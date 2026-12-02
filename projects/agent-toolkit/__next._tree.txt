@@ -1,3 +1,2 @@
-:HL["/_next/static/css/ef5bcf6481e23021.css","style"]
-:HL["/_next/static/css/6dc5da4d62dc0efd.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"projects","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"d","key":"agent-toolkit","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"H4TFRtyx77KR0j9I80cf5"}
+:HL["/_next/static/css/2cb2292368a9f0d5.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"projects","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"d","key":"agent-toolkit","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"O3D1pZg9YyNKtcFdXg_Uo"}

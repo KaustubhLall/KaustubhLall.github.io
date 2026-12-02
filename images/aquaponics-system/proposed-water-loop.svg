@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title description">
+  <title id="title">Proposed water loop</title>
+  <desc id="description">Fish tanks drain through a solids-lifting overflow and mechanical and biological filters into a sump. A return pump feeds the plant zones, and water flows back to the tanks.</desc>
+  <defs>
+    <marker id="flow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="m2 2 7 4-7 4" fill="none" stroke="#74dca0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="960" height="600" fill="#07110d"/>
+  <g fill="#102219" stroke="#47725a" stroke-width="2">
+    <rect x="48" y="169" width="240" height="122" rx="12"/>
+    <rect x="360" y="169" width="240" height="122" rx="12"/>
+    <rect x="672" y="169" width="240" height="122" rx="12"/>
+    <rect x="672" y="409" width="240" height="122" rx="12"/>
+    <rect x="360" y="409" width="240" height="122" rx="12"/>
+    <rect x="48" y="409" width="240" height="122" rx="12"/>
+  </g>
+  <g fill="none" stroke="#74dca0" stroke-width="5" stroke-linecap="round" marker-end="url(#flow)">
+    <path d="M296 230h53"/>
+    <path d="M608 230h53"/>
+    <path d="M792 300v97"/>
+    <path d="M664 470h-53"/>
+    <path d="M352 470h-53"/>
+    <path d="M168 400v-97"/>
+  </g>
+  <g font-family="monospace" font-weight="bold">
+    <text x="48" y="106" fill="#f2c679" font-size="49">Proposed water loop</text>
+    <g fill="#e9f2ec" text-anchor="middle" font-size="36">
+      <text x="168" y="242">Fish tanks</text>
+      <text x="480" y="219"><tspan x="480">Solids</tspan><tspan x="480" dy="41">overflow</tspan></text>
+      <text x="792" y="242">Filters</text>
+      <text x="792" y="482">Sump</text>
+      <text x="480" y="459"><tspan x="480">Return</tspan><tspan x="480" dy="41">pump</tspan></text>
+      <text x="168" y="459"><tspan x="168">Plant</tspan><tspan x="168" dy="41">zones</tspan></text>
+    </g>
+  </g>
+</svg>
