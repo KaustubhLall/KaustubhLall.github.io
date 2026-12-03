@@ -9,12 +9,15 @@ The old subset loop named selected columns but evaluated the full matrix. Its fi
 
 Clone https://github.com/KaustubhLall/drug-transporter-ml and check out the full repair commit above. From its root, create an isolated Python 3.12 environment, then run:
 
-    python -m pip install -r requirements-lock.txt
+    python -m pip install -r https://kaustubh-lall.dev/data/drug-transporter-ml/requirements-lock.txt
+    python -m pip check
     python -B -m unittest discover -s tests -v
 
 The tests use temporary outputs. The ordinary interactive program still requires Graphviz on PATH and a graphical environment for its final visualizations; those were not verified here.
 
-The two Python test files and dependency lock in this package are byte-identical to the repair commit. baseline-failures.txt retains the three pre-repair failures with machine paths reduced to filenames. The clean source snapshot reused the same isolated dependency installation. SHA256SUMS.json identifies every file in this package except itself.
+The two Python test files are byte-identical to the repair commit. The September verification used the dependency versions at that commit. On December 3, 2026, the portfolio lock updated Pillow from 12.3.0 to 13.0.0 for security fixes. In a fresh Windows Python 3.12.14 environment using this lock, pip reported no broken requirements and all ten software tests passed.
+
+baseline-failures.txt retains the three pre-repair failures with machine paths reduced to filenames. The September clean source snapshot reused the same isolated dependency installation. SHA256SUMS.json identifies every file in this package except itself.
 
 The 2020 publication is a separate source: https://doi.org/10.1074/jbc.RA119.010729. This maintenance audit neither replicates nor invalidates its experimental results. Tests and code are covered by the repository's MIT license.
 
